@@ -1,3 +1,3 @@
 Welcome to the docker wiki!
 
-[[https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg]]
+[[https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png]]
